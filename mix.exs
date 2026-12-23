@@ -8,7 +8,7 @@ defmodule Hermolaos.MixProject do
     [
       app: :hermolaos,
       version: @version,
-      elixir: "~> 1.14",
+      elixir: "~> 1.15",
       start_permanent: Mix.env() == :prod,
       elixirc_paths: elixirc_paths(Mix.env()),
       deps: deps(),
@@ -41,8 +41,10 @@ defmodule Hermolaos.MixProject do
 
   defp deps do
     [
-      # HTTP client
-      {:req, "~> 0.5"},
+      # Enforce the HTTP security fixes in consumer projects, not just mix.lock.
+      {:req, "~> 0.7 and >= 0.7.5"},
+      {:mint, "~> 1.12 and >= 1.12.1"},
+      {:hpax, "~> 1.1 and >= 1.1.1"},
       # JSON encoding/decoding
       {:jason, "~> 1.4"},
       # Option validation

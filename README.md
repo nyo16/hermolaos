@@ -20,7 +20,7 @@ An Elixir client for the [Model Context Protocol (MCP)](https://modelcontextprot
 
 ## Requirements
 
-- **Elixir** >= 1.14
+- **Elixir** >= 1.15
 - **Erlang/OTP** >= 25
 - **Node.js** >= 18 (only for stdio transport with npm-based MCP servers)
 
@@ -31,7 +31,7 @@ Add `hermolaos` to your list of dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:hermolaos, "~> 0.3.0"}
+    {:hermolaos, "~> 0.5.1"}
   ]
 end
 ```
