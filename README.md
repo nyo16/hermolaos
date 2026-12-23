@@ -31,7 +31,7 @@ Add `hermolaos` to your list of dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:hermolaos, "~> 0.5.1"}
+    {:hermolaos, "~> 0.5.2"}
   ]
 end
 ```
